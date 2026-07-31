@@ -27,6 +27,10 @@ public class Locators {
 		// driver.findElement(By.xpath("//input[starts-with(@id,'login-username')]")).sendKeys("hsdfdf");
 		driver.findElement(By.xpath("//input[@name='username' and @id='login-username']")).sendKeys("hfasff");
 		
+		
+		
+		driver.findElement(By.xpath("//input[contains(@id,'login-password')]")).sendKeys("123456");
+		
 		// New XPath Examples
 		driver.findElement(By.xpath("//input[contains(@id,'password')]"))
 	      .sendKeys("123456");
