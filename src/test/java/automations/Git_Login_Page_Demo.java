@@ -22,6 +22,11 @@ public class Git_Login_Page_Demo {
 
         driver.findElement(By.id("submit")).click();
 
+        // Verify login success by checking URL
+        String currentUrl = driver.getCurrentUrl();
+        Assert.assertTrue(currentUrl.contains("logged-in-successfully"), "Login failed - URL did not match expected");
+
+
         System.out.println("Login Successful");
 
         driver.quit();
